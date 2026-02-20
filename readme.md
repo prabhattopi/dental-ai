@@ -2,11 +2,6 @@
 
 A full-stack AI-powered patient management dashboard.
 
-## 🚀 Live Demo
-- **Frontend:** [Link to Vercel/Netlify]
-- **Backend API:** [Link to Render/Railway]
-- **API Documentation:** [Link to Swagger if added, or delete]
-
 ## 🛠 Tech Stack
 - **Frontend:** React 19, Vite, TypeScript, Tailwind CSS v4, TanStack Query.
 - **Backend:** Node.js (v22), Express, Prisma ORM, PostgreSQL (Neon/Supabase).
